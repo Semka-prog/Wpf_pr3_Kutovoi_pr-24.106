@@ -1,0 +1,19 @@
+# Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Resharper
+_ReSharper.*/
+*.DotSettings
+
+# NuGet
+packages/
+!packages.config
+
+# WPF
+*.xaml.cs
+*.xaml
